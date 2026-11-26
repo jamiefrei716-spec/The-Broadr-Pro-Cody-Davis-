@@ -1,0 +1,8 @@
+{
+  "name": "Cody Davis: The Boardr Pro Skate Park",
+  "description": "Interactive WebXR pro skateboarding simulation featuring Cody Davis, real-time physics with realistic materials, gesture-controlled flip tricks, grinds, and authentic 'The Boardr Live' contest scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
